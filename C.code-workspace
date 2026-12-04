@@ -25,9 +25,15 @@
             "path": "00_AVR_Project_Template"
         },
         {
+            "name": "01_AVR_Project_Led",
             "path": "01_AVR_Project_Led"
         },
         {
+            "name": "02_AVR_Project_Uebung7.1",
+            "path": "02_AVR_Project_Uebung7.1"
+        },
+        {
+            "name": "99_AVR_Project_KeyBoard",
             "path": "99_AVR_Project_KeyBoard"
         }
     ],

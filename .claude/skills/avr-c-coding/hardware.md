@@ -2,7 +2,7 @@
 
 Source: `doc/avrusbexpboard_schema.pdf`. MCU: AT90USB1287, 8 MHz crystal (Y1).
 
-## LEDs (active high: pin → 470 Ω → LED → GND)
+## LEDs (active high: pin → 470 Ω → LED → GND; schematic designators D2..D5 = LED1..LED4)
 
 | LED  | Pin |
 |------|-----|
