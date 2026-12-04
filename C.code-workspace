@@ -26,6 +26,9 @@
         },
         {
             "path": "01_AVR_Project_Led"
+        },
+        {
+            "path": "99_AVR_Project_KeyBoard"
         }
     ],
     "settings": {
